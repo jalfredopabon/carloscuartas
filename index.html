@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html class="light" lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Carlos Cuartas · Psicología Clínica</title>
+    <!-- Combined Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "background": "#faf9f8",
+                        "primary": "#091426",
+                        "primary-container": "#1e293b",
+                        "secondary": "#505f76",
+                        "secondary-container": "#d0e1fb",
+                        "tertiary": "#001815",
+                        "tertiary-container": "#002f2a",
+                        "surface": "#faf9f8",
+                        "surface-variant": "#e3e2e1",
+                        "surface-container": "#eeeeed",
+                        "surface-container-low": "#f4f3f2",
+                        "surface-container-high": "#e9e8e7",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-highest": "#e3e2e1",
+                        "on-surface": "#1a1c1c",
+                        "on-surface-variant": "#45474c",
+                        "on-primary": "#ffffff",
+                        "on-primary-container": "#8590a6",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-container": "#54647a",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#28a094",
+                        "on-background": "#1a1c1c",
+                        "primary-fixed": "#d8e3fb",
+                        "primary-fixed-dim": "#bcc7de",
+                        "secondary-fixed": "#d3e4fe",
+                        "secondary-fixed-dim": "#b7c8e1",
+                        "tertiary-fixed": "#89f5e7",
+                        "tertiary-fixed-dim": "#6bd8cb",
+                        "inverse-surface": "#2f3130",
+                        "inverse-on-surface": "#f1f0f0",
+                        "inverse-primary": "#bcc7de",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "outline": "#75777d",
+                        "outline-variant": "#c5c6cd"
+                    }
+                }
+            }
+        };
+    </script>
+    <style>
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        body { background-color: #faf9f8; color: #1a1c1c; -webkit-font-smoothing: antialiased; }
+        .editorial-shadow { box-shadow: 0 20px 40px rgba(30, 41, 59, 0.06); }
+        .hero-glow { filter: blur(80px); background: radial-gradient(circle, rgba(137, 245, 231, 0.15) 0%, rgba(255, 255, 255, 0) 70%); }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="selection:bg-tertiary-fixed selection:text-tertiary-container">
+
+    <!-- VERSION MÓVIL (Visible solo en tamaños pequeños) -->
+    <div class="block md:hidden">
+        <!-- Contenido Mobile se inyectará aquí -->
+        <header class="fixed top-0 w-full z-50 bg-stone-50/80 backdrop-blur-xl shadow-sm">
+            <div class="flex justify-between items-center px-6 py-4 w-full">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-highest">
+                        <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaml2RH8ttI8fndOB7rjWEEOjYwtMz8tv1fkCllHxIKBLhvcAF1diG_pxVB_JA2Jh0eq5g1Iw1pICfT7-liTK6y_hDStfXM0nSgTVl4xbbS6FTS-TChkUh71FADtaRe-SuTjVNaFVVYDfFbLDB_abDY2ZTMCGO8djQojzd_2MrocuKHPP48XcDVkEI2cPi3rXpZYMDo8uIQMpoYy4aAQ50ivZaziL1j_kAbaAxMBulEWeblEBGP0cvyj6ILwoyuuHTx_K0IeC-LUk"/>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-lg font-bold tracking-tighter text-slate-900">Carlos Cuartas</span>
+                        <span class="text-[10px] uppercase tracking-widest text-secondary">Psicología Clínica</span>
+                    </div>
+                </div>
+                <button class="p-2"><span class="material-symbols-outlined">menu</span></button>
+            </div>
+        </header>
+
+        <main class="pt-24 pb-32">
+            <section class="px-6 py-12 flex flex-col items-center text-center">
+                <div class="w-48 h-48 rounded-full p-1 bg-gradient-to-tr from-tertiary-fixed to-primary-container mb-8">
+                    <img class="w-full h-full rounded-full object-cover border-4 border-surface shadow-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQNJtfxOy_X9J66IaWDtmQ3iqViuWas_9KjpKe5QMFMG5ihJ2R_9MamoZlr5VHMjzP8PeyCAaDKcxUM3sEUDsZpOFQcvkakGTJJ9yG6BHSQr-jxsjdf057UzwKN3ghd1qTrPdB0n1S5RcgMccDhASTvTu3-48DijGaX1f7Nw6jZZ_nk1tL_ljietFl9IqAG-QgXeXJWWfrQOP1gu3sGGksNXyY8GUsov8uJKtKUDuca0SsenhmyCSs-UpdAXZXYF_wvq3gPvezKg0"/>
+                </div>
+                <h1 class="text-4xl font-extrabold tracking-tight text-primary mb-6">Tu bienestar emocional es mi prioridad</h1>
+                <p class="text-lg text-secondary leading-relaxed">Psicólogo Clínico especializado en salud mental y procesos de vida.</p>
+            </section>
+
+            <section class="px-6 py-20 bg-surface-container-low">
+                <span class="label-md uppercase tracking-widest text-secondary font-medium mb-4 block">Sobre mí</span>
+                <h2 class="text-3xl font-bold text-primary mb-6">Un enfoque humano para desafíos modernos</h2>
+                <p class="text-body-lg text-on-surface/80 leading-loose mb-6">Mi práctica se basa en la creación de un espacio seguro donde la palabra y la escucha se convierten en herramientas de transformación.</p>
+                <a class="text-tertiary font-semibold flex items-center gap-2" href="#">Leer más <span class="material-symbols-outlined">arrow_forward</span></a>
+            </section>
+
+            <section class="py-20 overflow-x-hidden">
+                <h2 class="px-6 text-3xl font-bold text-primary mb-10">Cápsulas de Salud Mental</h2>
+                <div class="flex overflow-x-auto gap-6 px-6 pb-8 hide-scrollbar snap-x">
+                    <div class="flex-none w-[280px] snap-start relative aspect-[9/16] rounded-2xl overflow-hidden shadow-lg bg-primary">
+                        <img class="absolute inset-0 w-full h-full object-cover opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZS_faMxSQ9idgga2bfKEUTwlARioqTw-GB5dVoM0YpPu_RpSFsfme8vU-rPREr7zsNBc_xOkYaqJBZOFv0maBMWwzx8nC0lG5AElYXLF61V2lzYKktyG1nTSH28vY5GCtRR7eRt4YJO4Ygfq32ksd9KENJngRIXlHM1XJlr-kbqV8jREvoPLLHMN6KemLLrKYDLNymkGoB16oLkO_ezsxYK55RR3BPnZ7LHQPgYJYJWXjIlD9Zl1qjRrdwbli27m445undvNOGIY"/>
+                        <div class="absolute inset-0 flex items-center justify-center"><span class="material-symbols-outlined text-5xl text-white">play_circle</span></div>
+                        <p class="absolute bottom-6 left-6 text-white font-medium">Gestión de ansiedad</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="px-6 py-12">
+                <div class="bg-primary text-white rounded-3xl p-8 flex flex-col gap-6">
+                    <h2 class="text-3xl font-bold">Explora el Podcast de Carlos Cuartas</h2>
+                    <p class="text-white/70">Conversaciones profundas sobre bienestar y el arte de vivir.</p>
+                    <button class="bg-tertiary-container text-on-tertiary-container px-8 py-3 rounded-md font-bold">Escuchar ahora</button>
+                </div>
+            </section>
+        </main>
+
+        <nav class="fixed bottom-0 left-0 w-full px-8 pb-6 pt-3 flex justify-between items-center bg-stone-50/90 backdrop-blur-md shadow-lg z-40">
+            <div class="flex flex-col items-center text-teal-900"><span class="material-symbols-outlined">home</span><span class="text-[11px] font-medium">Inicio</span></div>
+            <div class="flex flex-col items-center text-slate-400"><span class="material-symbols-outlined">subscriptions</span><span class="text-[11px] font-medium">Contenido</span></div>
+            <div class="flex flex-col items-center text-slate-400"><span class="material-symbols-outlined">person</span><span class="text-[11px] font-medium">Sobre mí</span></div>
+        </nav>
+    </div>
+
+    <!-- VERSION ESCRITORIO (Visible en tamaños md y superiores) -->
+    <div class="hidden md:block">
+        <nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md shadow-sm">
+            <div class="flex justify-between items-center px-12 py-6 max-w-screen-2xl mx-auto">
+                <div class="text-xl font-bold tracking-tighter text-slate-900">Carlos Cuartas</div>
+                <div class="flex items-center space-x-10 font-medium">
+                    <a class="text-teal-900 font-semibold border-b-2 border-teal-900 pb-1" href="#">Filosofía</a>
+                    <a class="text-slate-600 hover:text-slate-900" href="#">Servicios</a>
+                    <a class="text-slate-600 hover:text-slate-900" href="#">Recursos</a>
+                    <a class="text-slate-600 hover:text-slate-200" href="#">Contacto</a>
+                </div>
+                <button class="bg-tertiary-container text-on-tertiary-container px-6 py-3 rounded-md font-medium">Agendar Consulta</button>
+            </div>
+        </nav>
+
+        <main>
+            <section class="relative pt-48 pb-32 px-12 max-w-screen-2xl mx-auto">
+                <div class="grid grid-cols-12 items-center gap-16">
+                    <div class="col-span-7">
+                        <span class="label-md text-secondary uppercase tracking-widest mb-6 block">Psicólogo Clínico</span>
+                        <h1 class="text-8xl font-bold text-primary tracking-tighter leading-none mb-8">Tu equilibrio <br/> emocional</h1>
+                        <p class="text-xl text-on-surface-variant max-w-xl leading-relaxed mb-10">Un espacio diseñado para la introspección y el crecimiento clínico.</p>
+                        <button class="bg-tertiary-container text-on-tertiary-container px-8 py-4 rounded-md font-medium text-lg">Empezar ahora</button>
+                    </div>
+                    <div class="col-span-5 relative flex justify-end">
+                        <div class="hero-glow absolute inset-0 -z-10 bg-teal-200/20 blur-3xl"></div>
+                        <div class="w-[480px] h-[480px] rounded-full overflow-hidden border-[12px] border-surface-container-low shadow-2xl">
+                            <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBb3q3MZ5QJMBMBwPtsSmPCYDes6pRYEJoxCuKEJgWnwXoqu3kP8UxPzo5wK7PCVlUKkZpdk-MqDQz3Qp6GGhI06xAnNtIeSYTgi74q4ZKT4u4xCbfFQFAeymJlos0sy9yPflWwdWALEZInf66C6139FyGUj_15xo30XHVOugb04aU2YJWCM7SIwHEBLKbO5b40G85qpU8eU7wvP-8wJYb4_QdJFnX0Jw5lRMasZT2jGrHguNsvYL8hclOLq9lCS-Rt2XKo_3-wMic"/>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="py-32 px-12 bg-surface-container-low">
+                <div class="max-w-screen-2xl mx-auto">
+                    <h2 class="text-5xl font-bold text-primary mb-16">Psicología en movimiento</h2>
+                    <div class="grid grid-cols-4 gap-6">
+                        <div class="col-span-2 row-span-2 relative rounded-xl overflow-hidden h-[600px] bg-primary">
+                            <img class="absolute inset-0 w-full h-full object-cover opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7uV-6ppOFSaWRJcpxb_DMTHtASNJY76wh-s3er9wRnUTKmGT3GziDVdNnWB-j0ZrwW8OBW6yLFP-VqahNim5e2D5AzCfrjHK54nz9c69ZYcid4vqqegkJ9CJc8sO6iwSgXl370EgNirxJmdEkxjRdtOZcCHl9smpYOV01Uht2_CG9xv1eyEK0N5NlWeyM18NEWehEUIMyWP9J1zshS42yuIbe7laWjey0rsFcHzXmkQUd3jdup1utu5xpciXzkV9ofHoEOnxxmlw"/>
+                            <div class="absolute bottom-10 left-10 text-white"><h3 class="text-3xl font-bold">Ansiedad y calma</h3></div>
+                        </div>
+                        <div class="relative rounded-xl overflow-hidden h-[290px] bg-tertiary-fixed p-6 flex flex-col justify-between">
+                            <span class="material-symbols-outlined text-tertiary-container text-4xl">play_circle</span>
+                            <h3 class="text-xl font-bold text-tertiary-container">Límites sanos</h3>
+                        </div>
+                        <div class="relative rounded-xl overflow-hidden h-[290px] bg-secondary-container p-6 flex flex-col justify-between">
+                            <span class="material-symbols-outlined text-primary text-4xl">graphic_eq</span>
+                            <h3 class="text-xl font-bold text-primary">Mindfulness</h3>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="py-32 px-12">
+                <div class="max-w-screen-2xl mx-auto bg-primary rounded-2xl p-16 flex min-h-[500px]">
+                    <div class="w-1/2 flex flex-col justify-center">
+                        <h2 class="text-5xl font-bold text-white mb-6">Mente en Equilibrio</h2>
+                        <p class="text-white/70 text-lg mb-10">Conversaciones profundas sobre psicología y bienestar.</p>
+                        <button class="bg-tertiary-fixed text-tertiary-container px-8 py-4 rounded-full font-bold w-fit">Listen on Spotify</button>
+                    </div>
+                    <div class="w-1/2 relative bg-primary-container flex items-center justify-center rounded-xl overflow-hidden">
+                        <img class="absolute inset-0 w-full h-full object-cover opacity-40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvtraZVuV3pnDUveffH78_pnKIUIjpRRgYk6L8C7j8tCi5v4zSDmOm8VdhcLzYYXkZWhmWxYsSHIvjiivmv6cTBoX-MKLLSdvQLrVRvF0B-ozuJPyZyo9Vt9E2zoi5PnWNfxt56JgmRzXAbTmdV6T4eKnmoCPPXxSfEdLToFuwMy46NwHxb_foYNbkEdysevkOy4sYSGHryyH_ZQpQIFDVSEZCVSE6CmmS-0hdyYEv1oTRKiCQZXT4i03oBO0rbCB_Lv3uMW-90FQ"/>
+                        <span class="material-symbols-outlined text-8xl text-white/80">headphones</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="py-24 px-12 bg-surface-container-low border-t border-slate-200">
+            <div class="grid grid-cols-4 gap-12 max-w-screen-2xl mx-auto">
+                <div><div class="text-lg font-bold">Carlos Cuartas</div><p class="text-slate-500 mt-4 text-sm">Psicólogo Clínico Profesional.</p></div>
+                <div><h4 class="font-bold text-xs uppercase tracking-widest mb-6">Navegación</h4><nav class="flex flex-col gap-3 text-slate-500 text-sm"><span>Filosofía</span><span>Servicios</span></nav></div>
+                <div><h4 class="font-bold text-xs uppercase tracking-widest mb-6">Social</h4><nav class="flex flex-col gap-3 text-slate-500 text-sm"><span>LinkedIn</span><span>Instagram</span></nav></div>
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>
